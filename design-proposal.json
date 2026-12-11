@@ -1,0 +1,13 @@
+{
+  "site": "taofitcoaching",
+  "industry": "martial-arts-qigong-retreat",
+  "style": { "primary": "#30 Duotone", "supporting": [], "layout": ["#61 Magazine Grid Layout"], "interaction": ["#72 Scroll-Triggered Animation"] },
+  "fonts": ["DM Serif Display", "DM Serif Text"],
+  "palette": ["#ec268f", "#282829"],
+  "hero": "full-bleed rice-field photo of the coach, heading bottom-left over a charcoal fade, logo seal turning slowly at the right",
+  "sections": ["full-bleed hero", "yin-yang split method with three pillars", "charcoal coach profile with titles ledger", "discipline switcher with calligraphy seals", "retreat dates + transformation strip", "four retreat path portraits with prices", "core practices triptych", "schedule mosaic", "stay bento", "class price ledger + studio map", "testimonial portrait carousel", "faq accordion beside photo", "whatsapp contact form + compact footer"],
+  "motifs": ["yin-yang tree seal from the logo", "half-light / half-dark section split"],
+  "components": ["DisciplineSwitch", "PathCards", "StayBento", "ReviewCarousel", "FaqAccordion", "WhatsAppForm", "Reveal"],
+  "header": "sticky, logo seal left, menu right",
+  "footer": "single band on charcoal"
+}

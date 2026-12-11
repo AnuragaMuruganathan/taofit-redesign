@@ -1,0 +1,72 @@
+{
+  "site": "taofitcoaching",
+  "originalUrl": "https://taofitcoaching.com/",
+  "originalDomain": "taofitcoaching.com",
+  "siteType": "single-page",
+  "industry": "martial-arts-qigong-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "DM Serif Display",
+    "allowed": [
+      "DM Serif Display",
+      "DM Serif Text"
+    ],
+    "maxFamilies": 2
+  },
+  "colours": {
+    "brand": [
+      "#ec268f",
+      "#282829"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": [
+      ".dstage",
+      ".hs",
+      ".deck-sec"
+    ]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#30 Duotone",
+    "supporting": [],
+    "layout": [
+      "#61 Magazine Grid Layout"
+    ],
+    "interaction": [
+      "#72 Scroll-Triggered Animation",
+      "3D depth stages (inspired by miljofyrtarn.no)"
+    ]
+  },
+  "notes": [
+    "User: tile/element spacing must not exceed 5px; panels sit on a 4px lattice.",
+    "Logo font is DM Serif Display; DM Serif Text (same superfamily, text optical size) used for body copy.",
+    "Booking CTAs open WhatsApp +33663919362 (from the original site's chat widget); never link to taofitcoaching.com.",
+    "No play/pause buttons and no slide numbers in carousels.",
+    "User (11 Dec 2026): use miljofyrtarn.no as inspiration for its 3D scroll effect and make the site more interactive. Sticky scroll stages allowed: .dstage (depth tunnel), .deck-sec (card deck), .hs (reviews). Each stage frame is exactly one screen; the sections are exempt from the one-screen height check."
+  ]
+}
